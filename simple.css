@@ -432,18 +432,95 @@ div.item > .summary {
   margin: 0;
 }
 
+/* current role: accent card + live badge */
+.block .item.current-role {
+  position: relative;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  border: 1px solid rgba(127, 184, 148, 0.45);
+  border-left: 3px solid var(--accent);
+  border-radius: 12px;
+  background: linear-gradient(
+    100deg,
+    rgba(127, 184, 148, 0.14),
+    rgba(127, 184, 148, 0.03) 70%
+  );
+  box-shadow: 0 0 24px -10px rgba(127, 184, 148, 0.55);
+}
+
+.current-role .summary {
+  padding: 4px 0 0;
+}
+
+.current-role .exp-logo {
+  width: 36px;
+  height: 36px;
+}
+
+.current-role .strong {
+  font-size: 16px;
+}
+
+.now-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accentSoft);
+}
+
+.now-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 0 rgba(127, 184, 148, 0.6);
+  animation: now-pulse 2s ease-out infinite;
+}
+
+@keyframes now-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(127, 184, 148, 0.6);
+  }
+  70%,
+  100% {
+    box-shadow: 0 0 0 7px rgba(127, 184, 148, 0);
+  }
+}
+
+.now-date {
+  color: var(--accentSoft);
+  font-weight: 500;
+}
+
 .exp-toggle {
   appearance: none;
   cursor: pointer;
   font: inherit;
-  font-size: 13px;
-  line-height: 1;
+  font-size: 14px;
+  font-weight: 500;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
   color: var(--accentSoft);
-  border: 1px solid rgba(127, 184, 148, 0.5);
-  background: rgba(127, 184, 148, 0.1);
-  border-radius: 999px;
-  padding: 6px 11px;
+  border: 1px dashed rgba(127, 184, 148, 0.6);
+  background: rgba(127, 184, 148, 0.08);
+  border-radius: 10px;
+  padding: 10px 14px;
   transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.exp-toggle-chev {
+  transition: transform 0.2s;
+}
+
+.exp-toggle[aria-expanded="true"] .exp-toggle-chev {
+  transform: rotate(180deg);
 }
 
 .exp-toggle:hover,
@@ -478,7 +555,8 @@ div.item > .summary {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .prev-exp {
+  .prev-exp,
+  .now-dot {
     animation: none;
   }
 }

@@ -89,16 +89,9 @@
       <section class="block" id="experience">
         <div class="block-head">
           <h2>experience</h2>
-          <button
-            type="button"
-            class="exp-toggle"
-            aria-expanded="false"
-            aria-controls="prev-exp"
-          >
-            <span class="exp-toggle-label">+ 4 previous</span>
-          </button>
         </div>
-        <div class="item">
+        <div class="item current-role">
+          <span class="now-badge"><span class="now-dot"></span>current role</span>
           <div class="summary">
             <span class="exp-main">
               <img
@@ -111,9 +104,19 @@
                 <span class="muted exp-company">Magnet Forensics • Waterloo, ON</span>
               </span>
             </span>
-            <span class="muted">Nov 2026 – Present</span>
+            <span class="now-date">Nov 2026 – Present</span>
           </div>
         </div>
+
+        <button
+          type="button"
+          class="exp-toggle"
+          aria-expanded="false"
+          aria-controls="prev-exp"
+        >
+          <span class="exp-toggle-label">show 4 previous roles</span>
+          <span class="exp-toggle-chev" aria-hidden="true">▾</span>
+        </button>
 
           <div class="prev-exp" id="prev-exp" hidden>
         <details class="item">

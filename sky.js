@@ -1,4 +1,4 @@
-/* Night sky background: slowly rotating star trails + falling snow.
+/* Night sky background: rotating star trails + falling snow.
  * Both canvases sit behind the page content. Respects reduced motion. */
 (() => {
   const sky = document.getElementById("sky");
@@ -10,7 +10,7 @@
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
 
   const STAR_COUNT = 170;
-  const SPIN = (2 * Math.PI) / (15 * 60); // one full turn every 15 min
+  const SPIN = (2 * Math.PI) / 40; // one full turn every 40 s
   const MAX_TRAIL = (14 * Math.PI) / 180; // trails grow to 14°
   const TRAIL_SEGMENTS = 6;
 

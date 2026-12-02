@@ -259,7 +259,7 @@ document.addEventListener("DOMContentLoaded", () => {
     list.hidden = !open;
     // Show previous roles collapsed; reset any opened ones when hiding.
     if (!open) list.querySelectorAll("details.item").forEach((d) => (d.open = false));
-    label.textContent = open ? "− hide previous" : `+ ${count} previous`;
+    label.textContent = open ? "hide previous roles" : `show ${count} previous roles`;
   };
   render(false);
   btn.addEventListener("click", () => render(list.hidden));
