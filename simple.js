@@ -257,8 +257,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const render = (open) => {
     btn.setAttribute("aria-expanded", String(open));
     list.hidden = !open;
-    // Opening "previous" expands every role so the details are visible at once.
-    list.querySelectorAll("details.item").forEach((d) => (d.open = open));
+    // Show previous roles collapsed; reset any opened ones when hiding.
+    if (!open) list.querySelectorAll("details.item").forEach((d) => (d.open = false));
     label.textContent = open ? "− hide previous" : `+ ${count} previous`;
   };
   render(false);
