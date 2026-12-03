@@ -102,6 +102,7 @@ document.addEventListener("DOMContentLoaded", () => {
  * Instagram reel links, newest first.
  */
 const REELS = [
+  "https://www.instagram.com/reel/DgeHZXeyndj/",
   "https://www.instagram.com/reel/DgT66qFyiwO/", // @guelphmsa
   "https://www.instagram.com/reel/Df6AvIMSh82/", // Nov 19, 2026
   "https://www.instagram.com/reel/DfJePvWy_1j/", // Oct 31, 2026
